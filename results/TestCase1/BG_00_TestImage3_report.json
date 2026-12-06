@@ -1,0 +1,1066 @@
+{
+  "case": "TestCase1",
+  "cad": "FG_00.png",
+  "real": "BG_00_TestImage3.png",
+  "mask": "Mask_00_00.bmp",
+  "json": "0000.json",
+  "runtime_s": 48.9,
+  "counts": {
+    "PRESENT": 12,
+    "ABSENT": 1,
+    "UNCERTAIN": 1,
+    "NOT_VERIFIABLE": 15,
+    "NOT_IN_VIEW": 3
+  },
+  "absent_parts": [
+    "#25 hex nut style 1 gradeab_iso-7_BRep_1.017"
+  ],
+  "parts": [
+    {
+      "stencil": 1,
+      "name": "side_cover",
+      "part_class": "side_cover",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 4333px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 2,
+      "name": "box",
+      "part_class": "box",
+      "visible_px": 2672128,
+      "status": "PRESENT",
+      "reason": "CAD outline matched (evidence +0.59, 100% of best sibling)",
+      "confidence": 0.98,
+      "outline_score": 0.716,
+      "null_score": 0.3,
+      "evidence": 0.594,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        9
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        2131.1,
+        1139.2
+      ],
+      "bbox": [
+        1255,
+        193,
+        3073,
+        2119
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 3,
+      "name": "slanted_plate",
+      "part_class": "slanted_plate",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 358px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 4,
+      "name": "small_washer_2",
+      "part_class": "small_washer",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 700px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 5,
+      "name": "small_washer_1",
+      "part_class": "small_washer",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 531px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 6,
+      "name": "large_washer_5",
+      "part_class": "large_washer",
+      "visible_px": 13900,
+      "status": "PRESENT",
+      "reason": "CAD outline matched (evidence +0.51, 97% of best sibling)",
+      "confidence": 0.94,
+      "outline_score": 0.647,
+      "null_score": 0.279,
+      "evidence": 0.51,
+      "peer_ratio": 0.966,
+      "appearance_z": 1.0,
+      "offset_px": [
+        -6,
+        21
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        1634.1,
+        1958.5
+      ],
+      "bbox": [
+        1518,
+        1897,
+        1750,
+        2054
+      ],
+      "peers": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "stencil": 7,
+      "name": "large_washer_4",
+      "part_class": "large_washer",
+      "visible_px": 25265,
+      "status": "PRESENT",
+      "reason": "CAD outline matched (evidence +0.42, 80% of best sibling)",
+      "confidence": 0.69,
+      "outline_score": 0.536,
+      "null_score": 0.196,
+      "evidence": 0.424,
+      "peer_ratio": 0.8,
+      "appearance_z": 1.37,
+      "offset_px": [
+        -17,
+        11
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        1550.0,
+        1019.3
+      ],
+      "bbox": [
+        1405,
+        919,
+        1688,
+        1175
+      ],
+      "peers": [
+        6,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "stencil": 8,
+      "name": "large_washer_3",
+      "part_class": "large_washer",
+      "visible_px": 12519,
+      "status": "PRESENT",
+      "reason": "CAD outline matched (evidence +0.39, 86% of best sibling)",
+      "confidence": 0.77,
+      "outline_score": 0.575,
+      "null_score": 0.305,
+      "evidence": 0.389,
+      "peer_ratio": 0.858,
+      "appearance_z": 0.97,
+      "offset_px": [
+        16,
+        15
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        2657.7,
+        1909.1
+      ],
+      "bbox": [
+        2553,
+        1851,
+        2781,
+        2022
+      ],
+      "peers": [
+        6,
+        7,
+        9,
+        10
+      ]
+    },
+    {
+      "stencil": 9,
+      "name": "large_washer_2",
+      "part_class": "large_washer",
+      "visible_px": 17053,
+      "status": "PRESENT",
+      "reason": "CAD outline matched (evidence +0.64, 100% of best sibling)",
+      "confidence": 0.95,
+      "outline_score": 0.67,
+      "null_score": 0.084,
+      "evidence": 0.64,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.95,
+      "offset_px": [
+        -2,
+        15
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        2158.9,
+        1506.5
+      ],
+      "bbox": [
+        2040,
+        1433,
+        2290,
+        1639
+      ],
+      "peers": [
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "stencil": 10,
+      "name": "large_washer_1",
+      "part_class": "large_washer",
+      "visible_px": 23389,
+      "status": "PRESENT",
+      "reason": "CAD outline matched (evidence +0.51, 96% of best sibling)",
+      "confidence": 0.94,
+      "outline_score": 0.641,
+      "null_score": 0.263,
+      "evidence": 0.513,
+      "peer_ratio": 0.957,
+      "appearance_z": 0.67,
+      "offset_px": [
+        8,
+        4
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        2781.6,
+        978.6
+      ],
+      "bbox": [
+        2658,
+        879,
+        2934,
+        1133
+      ],
+      "peers": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "stencil": 11,
+      "name": "M10_nuts_5",
+      "part_class": "m10_nuts",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 291px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 12,
+      "name": "M10_nuts_4",
+      "part_class": "m10_nuts",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 211px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 13,
+      "name": "M10_nuts_3",
+      "part_class": "m10_nuts",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 199px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 14,
+      "name": "M10_nuts_2",
+      "part_class": "m10_nuts",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 72px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 15,
+      "name": "M10_nuts_1",
+      "part_class": "m10_nuts",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 105px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 16,
+      "name": "M8_nuts_3",
+      "part_class": "m8_nuts",
+      "visible_px": 6476,
+      "status": "PRESENT",
+      "reason": "CAD outline matched (evidence +0.40, 100% of best sibling)",
+      "confidence": 0.79,
+      "outline_score": 0.61,
+      "null_score": 0.35,
+      "evidence": 0.4,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        17,
+        40
+      ],
+      "rotation_deg": 3.0,
+      "scale": 0.9,
+      "centroid": [
+        2614.8,
+        688.7
+      ],
+      "bbox": [
+        2577,
+        634,
+        2647,
+        744
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 17,
+      "name": "M8_nuts_6",
+      "part_class": "m8_nuts",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 267px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 18,
+      "name": "M8_nuts_5",
+      "part_class": "m8_nuts",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 114px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 19,
+      "name": "M8_nuts_4",
+      "part_class": "m8_nuts",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 84px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 20,
+      "name": "M8_nuts_1",
+      "part_class": "m8_nuts",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 394px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 21,
+      "name": "M8_nuts_2",
+      "part_class": "m8_nuts",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 109px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 22,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "part_class": "hex nut style 1 gradeab_iso-7_brep",
+      "visible_px": 20255,
+      "status": "PRESENT",
+      "reason": "CAD outline matched (evidence +0.39, 94% of best sibling)",
+      "confidence": 0.76,
+      "outline_score": 0.637,
+      "null_score": 0.408,
+      "evidence": 0.386,
+      "peer_ratio": 0.937,
+      "appearance_z": 1.48,
+      "offset_px": [
+        9,
+        22
+      ],
+      "rotation_deg": 24.0,
+      "scale": 0.9,
+      "centroid": [
+        2674.7,
+        1963.2
+      ],
+      "bbox": [
+        2590,
+        1884,
+        2761,
+        2041
+      ],
+      "peers": [
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "stencil": 23,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "part_class": "hex nut style 1 gradeab_iso-7_brep",
+      "visible_px": 24809,
+      "status": "PRESENT",
+      "reason": "CAD outline matched (evidence +0.58, 96% of best sibling)",
+      "confidence": 0.96,
+      "outline_score": 0.654,
+      "null_score": 0.184,
+      "evidence": 0.576,
+      "peer_ratio": 0.962,
+      "appearance_z": 0.78,
+      "offset_px": [
+        -40,
+        1
+      ],
+      "rotation_deg": 27.0,
+      "scale": 1.0,
+      "centroid": [
+        2168.7,
+        1562.6
+      ],
+      "bbox": [
+        2080,
+        1471,
+        2258,
+        1652
+      ],
+      "peers": [
+        22,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "stencil": 24,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "part_class": "hex nut style 1 gradeab_iso-7_brep",
+      "visible_px": 30682,
+      "status": "PRESENT",
+      "reason": "CAD outline matched (evidence +0.54, 100% of best sibling)",
+      "confidence": 0.69,
+      "outline_score": 0.68,
+      "null_score": 0.306,
+      "evidence": 0.539,
+      "peer_ratio": 1.0,
+      "appearance_z": 3.21,
+      "offset_px": [
+        34,
+        8
+      ],
+      "rotation_deg": -21.0,
+      "scale": 0.9,
+      "centroid": [
+        2807.0,
+        1027.3
+      ],
+      "bbox": [
+        2699,
+        931,
+        2915,
+        1123
+      ],
+      "peers": [
+        22,
+        23,
+        25,
+        26
+      ]
+    },
+    {
+      "stencil": 25,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "part_class": "hex nut style 1 gradeab_iso-7_brep",
+      "visible_px": 31493,
+      "status": "ABSENT",
+      "reason": "CAD outline not found in photo (evidence +0.28 < 0.3); outline support only 71% of identical sibling parts; appearance unlike its sibling parts (z=4.1)",
+      "confidence": 0.67,
+      "outline_score": 0.48,
+      "null_score": 0.283,
+      "evidence": 0.276,
+      "peer_ratio": 0.706,
+      "appearance_z": 4.1,
+      "offset_px": [
+        -20,
+        8
+      ],
+      "rotation_deg": -3.0,
+      "scale": 1.1,
+      "centroid": [
+        1544.8,
+        1069.3
+      ],
+      "bbox": [
+        1450,
+        962,
+        1640,
+        1174
+      ],
+      "peers": [
+        22,
+        23,
+        24,
+        26
+      ]
+    },
+    {
+      "stencil": 26,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "part_class": "hex nut style 1 gradeab_iso-7_brep",
+      "visible_px": 20102,
+      "status": "PRESENT",
+      "reason": "CAD outline matched (evidence +0.47, 99% of best sibling)",
+      "confidence": 0.91,
+      "outline_score": 0.676,
+      "null_score": 0.386,
+      "evidence": 0.472,
+      "peer_ratio": 0.994,
+      "appearance_z": 1.02,
+      "offset_px": [
+        -3,
+        21
+      ],
+      "rotation_deg": 12.0,
+      "scale": 0.9,
+      "centroid": [
+        1633.2,
+        2011.6
+      ],
+      "bbox": [
+        1555,
+        1931,
+        1711,
+        2090
+      ],
+      "peers": [
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "stencil": 27,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "part_class": "hex nut style 1 gradeab_iso-7_brep",
+      "visible_px": 3107,
+      "status": "UNCERTAIN",
+      "reason": "cluttered surroundings: decoy locations already score 0.77, so the outline match (0.85) is not conclusive",
+      "confidence": 0.5,
+      "outline_score": 0.853,
+      "null_score": 0.771,
+      "evidence": 0.356,
+      "peer_ratio": 1.308,
+      "appearance_z": 0.0,
+      "offset_px": [
+        16,
+        -35
+      ],
+      "rotation_deg": 3.0,
+      "scale": 1.0,
+      "centroid": [
+        1258.6,
+        958.8
+      ],
+      "bbox": [
+        1244,
+        889,
+        1279,
+        1019
+      ],
+      "peers": [
+        32
+      ]
+    },
+    {
+      "stencil": 28,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "part_class": "hex nut style 1 gradeab_iso-7_brep",
+      "visible_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "reason": "too little visible in CAD view: 18px raw, 0px after removing anti-aliasing speckle (<1500)",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 29,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "part_class": "hex nut style 1 gradeab_iso-7_brep",
+      "visible_px": 0,
+      "status": "NOT_IN_VIEW",
+      "reason": "part is fully hidden in this CAD view",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 30,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "part_class": "hex nut style 1 gradeab_iso-7_brep",
+      "visible_px": 0,
+      "status": "NOT_IN_VIEW",
+      "reason": "part is fully hidden in this CAD view",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 31,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "part_class": "hex nut style 1 gradeab_iso-7_brep",
+      "visible_px": 0,
+      "status": "NOT_IN_VIEW",
+      "reason": "part is fully hidden in this CAD view",
+      "confidence": 0.0,
+      "outline_score": 0.0,
+      "null_score": 0.0,
+      "evidence": 0.0,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        0,
+        0
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "bbox": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "peers": []
+    },
+    {
+      "stencil": 32,
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "part_class": "hex nut style 1 gradeab_iso-7_brep",
+      "visible_px": 5553,
+      "status": "PRESENT",
+      "reason": "CAD outline matched (evidence +0.44, 100% of best sibling)",
+      "confidence": 0.86,
+      "outline_score": 0.652,
+      "null_score": 0.381,
+      "evidence": 0.438,
+      "peer_ratio": 1.0,
+      "appearance_z": 0.0,
+      "offset_px": [
+        -5,
+        -1
+      ],
+      "rotation_deg": 0.0,
+      "scale": 1.0,
+      "centroid": [
+        2542.4,
+        691.2
+      ],
+      "bbox": [
+        2494,
+        660,
+        2590,
+        722
+      ],
+      "peers": [
+        27
+      ]
+    }
+  ]
+}

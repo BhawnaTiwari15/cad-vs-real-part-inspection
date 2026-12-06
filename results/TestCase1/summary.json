@@ -1,0 +1,59 @@
+[
+  {
+    "case": "TestCase1",
+    "real": "BG_00.png",
+    "counts": {
+      "PRESENT": 13,
+      "ABSENT": 0,
+      "UNCERTAIN": 1,
+      "NOT_VERIFIABLE": 15,
+      "NOT_IN_VIEW": 3
+    },
+    "absent_parts": [],
+    "runtime_s": 48.0
+  },
+  {
+    "case": "TestCase1",
+    "real": "BG_00_TestImage.png",
+    "counts": {
+      "PRESENT": 11,
+      "ABSENT": 2,
+      "UNCERTAIN": 1,
+      "NOT_VERIFIABLE": 15,
+      "NOT_IN_VIEW": 3
+    },
+    "absent_parts": [
+      "#10 large_washer_1",
+      "#24 hex nut style 1 gradeab_iso-7_BRep_1.021"
+    ],
+    "runtime_s": 50.4
+  },
+  {
+    "case": "TestCase1",
+    "real": "BG_00_TestImage2.png",
+    "counts": {
+      "PRESENT": 13,
+      "ABSENT": 0,
+      "UNCERTAIN": 1,
+      "NOT_VERIFIABLE": 15,
+      "NOT_IN_VIEW": 3
+    },
+    "absent_parts": [],
+    "runtime_s": 48.7
+  },
+  {
+    "case": "TestCase1",
+    "real": "BG_00_TestImage3.png",
+    "counts": {
+      "PRESENT": 12,
+      "ABSENT": 1,
+      "UNCERTAIN": 1,
+      "NOT_VERIFIABLE": 15,
+      "NOT_IN_VIEW": 3
+    },
+    "absent_parts": [
+      "#25 hex nut style 1 gradeab_iso-7_BRep_1.017"
+    ],
+    "runtime_s": 48.9
+  }
+]

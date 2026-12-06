@@ -1,0 +1,33 @@
+stencil,name,status,confidence,outline_score,null_score,evidence,peer_ratio,appearance_z,offset_dx_px,offset_dy_px,rotation_deg,scale,visible_px,reason
+1,side_cover,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 4333px raw, 0px after removing anti-aliasing speckle (<1500)"
+2,box,PRESENT,0.98,0.737,0.3,0.625,1.0,0.0,-1,9,0.0,1.0,2672128,"CAD outline matched (evidence +0.62, 100% of best sibling)"
+3,slanted_plate,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 358px raw, 0px after removing anti-aliasing speckle (<1500)"
+4,small_washer_2,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 700px raw, 0px after removing anti-aliasing speckle (<1500)"
+5,small_washer_1,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 531px raw, 0px after removing anti-aliasing speckle (<1500)"
+6,large_washer_5,PRESENT,0.95,0.697,0.3,0.567,0.971,1.01,-6,21,0.0,1.0,13900,"CAD outline matched (evidence +0.57, 97% of best sibling)"
+7,large_washer_4,PRESENT,0.83,0.609,0.211,0.504,0.848,1.44,-22,11,0.0,1.0,25265,"CAD outline matched (evidence +0.50, 85% of best sibling)"
+8,large_washer_3,PRESENT,0.85,0.62,0.329,0.433,0.864,1.63,16,14,0.0,1.0,12519,"CAD outline matched (evidence +0.43, 86% of best sibling)"
+9,large_washer_2,PRESENT,0.96,0.718,0.095,0.688,1.0,0.94,-2,16,0.0,1.0,17053,"CAD outline matched (evidence +0.69, 100% of best sibling)"
+10,large_washer_1,ABSENT,1.0,0.114,0.281,-0.232,0.159,2.95,28,2,0.0,1.1,23389,CAD outline not found in photo (evidence -0.23 < 0.3); outline support only 16% of identical sibling parts
+11,M10_nuts_5,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 291px raw, 0px after removing anti-aliasing speckle (<1500)"
+12,M10_nuts_4,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 211px raw, 0px after removing anti-aliasing speckle (<1500)"
+13,M10_nuts_3,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 199px raw, 0px after removing anti-aliasing speckle (<1500)"
+14,M10_nuts_2,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 72px raw, 0px after removing anti-aliasing speckle (<1500)"
+15,M10_nuts_1,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 105px raw, 0px after removing anti-aliasing speckle (<1500)"
+16,M8_nuts_3,PRESENT,0.85,0.638,0.365,0.43,1.0,0.0,8,-5,-6.0,1.1,6476,"CAD outline matched (evidence +0.43, 100% of best sibling)"
+17,M8_nuts_6,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 267px raw, 0px after removing anti-aliasing speckle (<1500)"
+18,M8_nuts_5,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 114px raw, 0px after removing anti-aliasing speckle (<1500)"
+19,M8_nuts_4,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 84px raw, 0px after removing anti-aliasing speckle (<1500)"
+20,M8_nuts_1,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 394px raw, 0px after removing anti-aliasing speckle (<1500)"
+21,M8_nuts_2,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 109px raw, 0px after removing anti-aliasing speckle (<1500)"
+22,hex nut style 1 gradeab_iso-7_BRep_1.019,PRESENT,0.84,0.67,0.428,0.422,0.933,1.76,8,22,27.0,0.9,20255,"CAD outline matched (evidence +0.42, 93% of best sibling)"
+23,hex nut style 1 gradeab_iso-7_BRep_1.020,PRESENT,0.96,0.686,0.198,0.608,0.955,0.17,-40,1,27.0,1.0,24809,"CAD outline matched (evidence +0.61, 96% of best sibling)"
+24,hex nut style 1 gradeab_iso-7_BRep_1.021,ABSENT,1.0,0.152,0.234,-0.107,0.212,6.59,-37,40,3.0,0.9,30682,CAD outline not found in photo (evidence -0.11 < 0.3); outline support only 21% of identical sibling parts; appearance unlike its sibling parts (z=6.6)
+25,hex nut style 1 gradeab_iso-7_BRep_1.017,PRESENT,0.93,0.652,0.306,0.499,0.908,1.05,-24,11,-27.0,0.9,31493,"CAD outline matched (evidence +0.50, 91% of best sibling)"
+26,hex nut style 1 gradeab_iso-7_BRep_1.018,PRESENT,0.94,0.718,0.41,0.522,1.0,1.2,-3,21,12.0,0.9,20102,"CAD outline matched (evidence +0.52, 100% of best sibling)"
+27,hex nut style 1 gradeab_iso-7_BRep_1.003,UNCERTAIN,0.5,0.856,0.809,0.246,1.257,0.0,17,-33,3.0,1.1,3107,"cluttered surroundings: decoy locations already score 0.81, so the outline match (0.86) is not conclusive"
+28,hex nut style 1 gradeab_iso-7_BRep_1.004,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 18px raw, 0px after removing anti-aliasing speckle (<1500)"
+29,hex nut style 1 gradeab_iso-7_BRep_1.001,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+30,hex nut style 1 gradeab_iso-7_BRep_1.002,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+31,hex nut style 1 gradeab_iso-7_BRep_1.027,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+32,hex nut style 1 gradeab_iso-7_BRep_1.028,PRESENT,0.9,0.681,0.399,0.468,1.0,0.0,-5,-1,0.0,1.0,5553,"CAD outline matched (evidence +0.47, 100% of best sibling)"

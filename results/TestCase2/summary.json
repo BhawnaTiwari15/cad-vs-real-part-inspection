@@ -1,0 +1,18 @@
+[
+  {
+    "case": "TestCase2",
+    "real": "BG_00.png",
+    "counts": {
+      "PRESENT": 6,
+      "ABSENT": 2,
+      "UNCERTAIN": 0,
+      "NOT_VERIFIABLE": 14,
+      "NOT_IN_VIEW": 10
+    },
+    "absent_parts": [
+      "#30 Bolts_M8_2",
+      "#31 Bolts_M8_1"
+    ],
+    "runtime_s": 43.0
+  }
+]

@@ -1,0 +1,33 @@
+stencil,name,status,confidence,outline_score,null_score,evidence,peer_ratio,appearance_z,offset_dx_px,offset_dy_px,rotation_deg,scale,visible_px,reason
+1,Side cover 2,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+2,Side cover-1,PRESENT,0.98,0.864,0.3,0.806,1.0,0.0,1,10,0.0,1.0,543868,"CAD outline matched (evidence +0.81, 100% of best sibling)"
+3,Large_washer-2,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+4,Large_washer-3,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 40px raw, 0px after removing anti-aliasing speckle (<1500)"
+5,Large_washer-4,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 37px raw, 0px after removing anti-aliasing speckle (<1500)"
+6,Large_washer-5,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+7,Large_washer-1,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 58px raw, 0px after removing anti-aliasing speckle (<1500)"
+8,Small_Washer_2,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 1513px raw, 0px after removing anti-aliasing speckle (<1500)"
+9,Small_Washer_1,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 1000px raw, 0px after removing anti-aliasing speckle (<1500)"
+10,Nuts_M10_5,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+11,Nuts_M10_4,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 24px raw, 0px after removing anti-aliasing speckle (<1500)"
+12,Nuts_M10_3,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+13,Nuts_M10_2,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+14,Nuts_M10_1,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 60px raw, 0px after removing anti-aliasing speckle (<1500)"
+15,Bolts_M10_5,PRESENT,0.95,0.928,0.48,0.862,0.928,0.0,9,12,-3.0,0.9,4079,"CAD outline matched (evidence +0.86, 93% of best sibling)"
+16,Bolts_M10_4,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 1746px raw, 0px after removing anti-aliasing speckle (<1500)"
+17,Bolts_M10_3,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 787px raw, 0px after removing anti-aliasing speckle (<1500)"
+18,Bolts_M10_2,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+19,Bolts_M10_1,PRESENT,0.98,1.0,0.174,1.0,1.0,0.0,-8,16,-3.0,0.9,4714,"CAD outline matched (evidence +1.00, 100% of best sibling)"
+20,Nuts_M8_6,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+21,Nuts_M8_5,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 66px raw, 0px after removing anti-aliasing speckle (<1500)"
+22,Nuts_M8_4,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 122px raw, 0px after removing anti-aliasing speckle (<1500)"
+23,Nuts_M8_3,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 129px raw, 0px after removing anti-aliasing speckle (<1500)"
+24,Nuts_M8_2,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 2267px raw, 0px after removing anti-aliasing speckle (<1500)"
+25,Nuts_M8_1,NOT_VERIFIABLE,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,"too little visible in CAD view: 30px raw, 0px after removing anti-aliasing speckle (<1500)"
+26,Bolts_M8_6,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+27,Bolts_M8_5,NOT_IN_VIEW,0.0,0.0,0.0,0.0,1.0,0.0,0,0,0.0,1.0,0,part is fully hidden in this CAD view
+28,Bolts_M8_4,PRESENT,0.98,0.937,0.286,0.912,0.998,0.0,-2,2,-9.0,1.1,11897,"CAD outline matched (evidence +0.91, 100% of best sibling)"
+29,Bolts_M8_3,PRESENT,0.98,0.939,0.248,0.919,1.0,0.0,-7,4,24.0,1.1,11580,"CAD outline matched (evidence +0.92, 100% of best sibling)"
+30,Bolts_M8_2,ABSENT,0.72,0.649,0.218,0.551,0.691,0.0,-7,3,0.0,0.9,12170,outline support only 69% of identical sibling parts
+31,Bolts_M8_1,ABSENT,0.93,0.553,0.218,0.429,0.589,0.0,-9,21,6.0,0.9,12331,outline support only 59% of identical sibling parts
+32,Box,PRESENT,0.93,0.65,0.3,0.499,1.0,0.0,-19,7,0.0,1.0,1683405,"CAD outline matched (evidence +0.50, 100% of best sibling)"
